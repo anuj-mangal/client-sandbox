@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gcloud --version)",
+      "PowerShell(gcloud --version)"
+    ]
+  }
+}
