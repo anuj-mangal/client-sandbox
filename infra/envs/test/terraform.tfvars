@@ -1,4 +1,5 @@
 project_id = "client-sandbox-test"
+env        = "test"
 
 apis = [
   "run.googleapis.com",
